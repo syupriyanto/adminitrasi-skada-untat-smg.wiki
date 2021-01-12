@@ -3,4 +3,4 @@
 SKADA Merupakan web aplikasi yang mendukung kuliah daring yang di gunakan oleh untag semarang.
 
 Tampilan skada
-![gmbar skdad](https://drive.google.com/drive/folders/1g4UPNBbqLkpnOHvYFdiZHztpkKjsd5Xd)
+![gambar skada](https://drive.google.com/file/d/1efzy7aJTnPm_-oyolu2QcEIeTsGZyifi/view?usp=sharing)
